@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Who Wants to Be a Millionaire - Naira Edition</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="container">
+      <!-- START SCREEN -->
+      <div class="screen active" id="start-screen">
+        <div class="start-content">
+          <h1>RUFISDATA AND ADEWALE CONTRIBUTIONS</h1>
+          <h1>💰 CORPERS WHO WANTS TO BE A MILLIONAIRE 💰</h1>
+          <p class="subtitle">NAIRA EDITION</p>
+          <p class="tagline">Answer 20 questions and win ₦1,000,000!</p>
+          <button id="start-btn" class="start-btn">START GAME</button>
+        </div>
+      </div>
+
+      <!-- QUIZ SCREEN -->
+      <div class="screen" id="quiz-screen">
+        <div class="quiz-container">
+          <!-- Prize Ladder -->
+          <div class="prize-ladder">
+            <h3>Prize Ladder</h3>
+            <div id="prize-list" class="prize-list"></div>
+          </div>
+
+          <!-- Main Quiz Area -->
+          <div class="quiz-main">
+            <!-- Question Counter and Current Prize -->
+            <div class="quiz-top">
+              <div class="question-counter">
+                Question <span id="current-question">1</span> of <span id="total-questions">20</span>
+              </div>
+              <div class="current-prize">
+                Current Prize: <span id="current-prize">₦0</span>
+              </div>
+              <div class="safe-level" id="safe-level"></div>
+            </div>
+
+            <!-- Question -->
+            <div class="question-box">
+              <h2 id="question-text">Question goes here</h2>
+            </div>
+
+            <!-- Answers -->
+            <div id="answers-container" class="answers-container"></div>
+
+            <!-- Lifelines -->
+            <div class="lifelines">
+              <button class="lifeline-btn" id="fifty-fifty" title="Remove 2 wrong answers">
+                50/50
+              </button>
+              <button class="lifeline-btn" id="ask-audience" title="See audience votes">
+                ASK AUDIENCE
+              </button>
+              <button class="lifeline-btn" id="phone-friend" title="Get a hint">
+                PHONE FRIEND
+              </button>
+            </div>
+
+            <!-- Go Back Button -->
+            <button class="goback" id="goback">EXIT GAME</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- RESULT SCREEN -->
+      <div id="result-screen" class="screen">
+        <div class="result-content">
+          <h1>GAME OVER</h1>
+          <div class="result-box">
+            <p class="result-label">You Won:</p>
+            <p class="result-amount">₦<span id="final-prize">0</span></p>
+            <p id="result-message" class="result-message">Great effort!</p>
+          </div>
+          <button id="restart-btn" class="restart-btn">PLAY AGAIN</button>
+        </div>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
